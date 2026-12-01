@@ -9,7 +9,7 @@
 
 ---
 
-## 💌 Feliz 2 anos, meu girassol!
+## 💌 Feliz 2 anos, minha princesa!
 
 Nosso amor deu 2 voltas ao redor do Sol. As estações mudaram, mas meu carinho e cuidado por você nunca pararam de florescer! 🌸
 Espero que goste do seu pequeno presente
